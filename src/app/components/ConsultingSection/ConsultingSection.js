@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { consultingServices, additionalInfo } from "./consultingData";
 
 export default function ConsultingSection() {
@@ -19,6 +20,9 @@ export default function ConsultingSection() {
           Specialized in frontend development, user experience design, and web accessibility.
           Helping teams build inclusive, high-quality digital products.
         </p>
+        <p className="text-center text-zomp font-semibold text-base -mt-8 mb-12">
+          IAAP Certified Professional in Accessibility Core Competencies (CPACC)
+        </p>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           {consultingServices.map((service, index) => (
@@ -31,7 +35,10 @@ export default function ConsultingSection() {
               </h3>
 
               <ul className="space-y-4" role="list">
-                {service.points.map((point, pointIndex) => (
+                {service.points.map((rawPoint, pointIndex) => {
+                  const point =
+                    typeof rawPoint === "string" ? { text: rawPoint } : rawPoint;
+                  return (
                   <li
                     key={pointIndex}
                     className="flex items-start gap-3 text-raisin-black"
@@ -50,9 +57,20 @@ export default function ConsultingSection() {
                         d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"
                       />
                     </svg>
-                    <span className="text-base leading-relaxed">{point}</span>
+                    <span className="text-base leading-relaxed">
+                      {point.text}
+                      {point.link && (
+                        <Link
+                          href={point.link.href}
+                          className="block mt-1 font-semibold underline underline-offset-4 decoration-carrot-orange hover:text-carrot-orange focus:outline-none focus-visible:ring-2 focus-visible:ring-carrot-orange rounded"
+                        >
+                          {point.link.label} <span aria-hidden="true">→</span>
+                        </Link>
+                      )}
+                    </span>
                   </li>
-                ))}
+                  );
+                })}
               </ul>
             </article>
           ))}

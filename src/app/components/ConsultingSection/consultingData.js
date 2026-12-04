@@ -18,7 +18,13 @@ export const consultingServices = [
     points: [
       "Ensure WCAG compliance and implement accessibility best practices across all user interfaces",
       "Establish automated testing strategies and continuous integration workflows",
-      "Conduct accessibility audits and provide actionable recommendations",
+      {
+        text: "Conduct accessibility audits and provide actionable recommendations",
+        link: {
+          href: "/projects/wcag-audit-case-study",
+          label: "View sample audit report",
+        },
+      },
       "Support teams with sprint planning, risk identification, and technical documentation",
     ],
   },
