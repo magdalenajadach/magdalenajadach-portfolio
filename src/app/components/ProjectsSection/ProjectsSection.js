@@ -52,6 +52,7 @@ export default function ProjectsSection() {
                 <p className="text-lg mb-4 text-raisin-black leading-relaxed">
                   {project.description}
                 </p>
+                <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
                 {project.internal ? (
                   <Link
                     href={project.url}
@@ -90,12 +91,13 @@ export default function ProjectsSection() {
                     href={project.repoUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 text-lg font-semibold text-raisin-black underline underline-offset-4 decoration-carrot-orange px-4 py-2 sm:ml-2 hover:text-carrot-orange focus:outline-none focus-visible:ring-2 focus-visible:ring-carrot-orange rounded-md"
+                    className="inline-flex items-center gap-2 text-lg font-semibold text-raisin-black underline underline-offset-4 decoration-carrot-orange py-2 hover:text-carrot-orange focus:outline-none focus-visible:ring-2 focus-visible:ring-carrot-orange rounded-md"
                     aria-label={`View ${project.title} source code on GitHub (opens in new tab)`}
                   >
                     View code on GitHub
                   </a>
                 )}
+                </div>
               </div>
             </div>
           </article>
