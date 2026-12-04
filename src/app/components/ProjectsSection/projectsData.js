@@ -4,7 +4,30 @@
  */
 
 export const projectsData = [
-    {
+  {
+    title: "Accessibility Audit (Case Study)",
+    description:
+      "An accessibility conformance audit of an online assessment platform against WCAG 2.2 Level AA, covering anonymous, candidate and assessor views. Combined keyboard-only testing with Accessibility Insights, Lighthouse, WAVE and axe DevTools to uncover critical contrast, focus-visibility and semantic structure barriers. Delivered a prioritised remediation plan with code-level recommendations.",
+    url: "/projects/wcag-audit-case-study",
+    internal: true,
+    ctaLabel: "Read Case Study",
+    imageUrl: "/projects/wcag-audit.svg",
+    imageFit: "contain",
+    imageBg: "#2E2836",
+    imageAlt: "Accessibility audit summary graphic: WCAG 2.2 AA findings grouped as Perceivable, Operable, Understandable and Robust",
+  },
+  {
+    title: "Flufi",
+    description:
+      "Flufi connects people who want to help animals with concrete opportunities to get involved, shared by animal shelters, charities and community organisations. Developed as part of a Living Lab process at Jagiellonian University, it started as research and Figma prototyping with people working in animal welfare, then grew into a standalone web application that was deployed and iterated on based on volunteer feedback.",
+    url: "https://flufi.pl",
+    repoUrl: "https://github.com/magdalenajadach/flufi",
+    imageUrl: "/projects/flufi.png",
+    imageFit: "contain",
+    imageBg: "#f0ebe2",
+    imageAlt: "Flufi logo: a hand-drawn dog with the word flufi",
+  },
+  {
     title: "Medical Tracker",
     description:
       "The Medical Tracker is a web application designed to help users manage their health data effectively. Built with React and Node.js, it offers features like medication tracking, appointment scheduling, and health reminders.",
